@@ -18,7 +18,7 @@ export const expCards: ExpCardsProps[] = [
     title: "Software Engineer — Control Risks",
     date: "Mar 2023 – Present",
     responsibilities: [
-      "Developed and maintained RESTful APIs and microservices using ASP.NET Core and Node.js, improving system modularity and maintainability.",
+      "Developed and maintained RESTful APIs and microservices using ASP.NET Core.",
       "Conducted regular code reviews, paired programming sessions, and technical workshops to improve code quality.",
       "Wrote and executed unit tests with xUnit and Jest to validate key business logic, achieving 60% coverage in assigned modules.",
       "Contributed to 5 cross-functional projects, applying React, C#, SQL Server, and CosmosDB to deliver scalable and efficient solutions.",
@@ -36,8 +36,8 @@ export const expCards: ExpCardsProps[] = [
     title: "Web Specialist — Live And Invest Overseas",
     date: "Sep 2020 – Oct 2022",
     responsibilities: [
-      "Developed and maintained responsive WordPress sites with custom page templates, reducing bounce rates by 23% and improving user engagement.",
-      "Conducted performance audits and applied CSS and JavaScript optimizations to achieve 20% faster page load times.",
+      "Maintained WordPress websites and promotional pages, and modified existing themes and internal plugins.",
+      "Simplified CSS and JavaScript to improve load times.",
       "Ensured website security and compliance by applying best practices in plugin management, access control, and regular vulnerability assessments.",
     ],
   },

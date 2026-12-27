@@ -7,7 +7,7 @@ export type SocialImgsProps = {
 export const socialImgs: SocialImgsProps[] = [
   {
     name: "LinkedIn",
-    url: "https://www.linkedin.com/in/edwin-pile-583652234/",
+    url: "https://www.linkedin.com/in/edwin-pile-prazeres/",
     imgPath: "./images/linkedin.png",
   },
   {

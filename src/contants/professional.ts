@@ -3,7 +3,7 @@ export const employment = [
     company: "Control Risks",
     role: "Software Engineer",
     period: "March 2023 — October 2026",
-    summary: "Built enterprise due-diligence and screening workflows with React, C#/.NET, Node.js and Azure.",
+    summary: "Built enterprise due-diligence and screening workflows with C#/.NET, React, TypeScript and Azure.",
     contributions: [
       { title: "Asynchronous APIs", detail: "Implemented asynchronous screening, reporting and matching workflows with result polling and event notifications; supported testing and production releases." },
       { title: "Data migration", detail: "Rebuilt endpoints and transformed SQL Server records for a migration from a monolith to microservices and Cosmos DB, preserving business rules and validating application flows." },
@@ -18,8 +18,8 @@ export const employment = [
     period: "September 2020 — October 2022",
     summary: "Responsive websites, performance investigation and day-to-day reliability.",
     contributions: [
-      { title: "Responsive delivery", detail: "Built and maintained responsive WordPress sites and custom templates, contributing to a reported 23% reduction in bounce rate." },
-      { title: "Performance & maintenance", detail: "Optimized JavaScript, CSS and site performance, improving page-load time by approximately 20%; maintained site security and access controls." },
+      { title: "Responsive delivery", detail: "Maintained WordPress websites and promotional pages, and modified existing themes and internal plugins." },
+      { title: "Performance & maintenance", detail: "Simplified CSS and JavaScript to improve load times." },
     ],
   },
 ];
@@ -43,7 +43,7 @@ export const capabilities = [
 
 export const technologyGroups = [
   { title: "Interfaces", tools: ["React", "TypeScript", "React Native", "JavaScript", "HTML & CSS", "Tailwind CSS"] },
-  { title: "APIs & services", tools: ["C#/.NET", "ASP.NET Core", "Node.js", "NestJS", "REST", "GraphQL"] },
+  { title: "APIs & services", tools: ["C#/.NET", "ASP.NET Core", "REST", "GraphQL", "Node.js & NestJS (personal projects)"] },
   { title: "Data & cloud", tools: ["SQL Server", "PostgreSQL", "Azure Cosmos DB", "Microsoft Azure", "Service Bus", "Blob Storage"] },
   { title: "Quality & delivery", tools: ["xUnit", "Jest", "Git", "Azure DevOps", "OpenAPI"] },
 ];

@@ -116,7 +116,7 @@ Keelwatch evidence: [case study](https://github.com/EPraz/keelwatch/blob/master/
 [repository and recording](https://github.com/EPraz/keelwatch).
 
 Contact: [email](mailto:epilepra@gmail.com),
-[LinkedIn](https://www.linkedin.com/in/edwin-pile-583652234/),
+[LinkedIn](https://www.linkedin.com/in/edwin-pile-prazeres/),
 [GitHub](https://github.com/EPraz).
 
 The reconstruction spec, tickets and owner approvals remain Local Markdown under
