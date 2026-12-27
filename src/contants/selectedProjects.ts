@@ -40,21 +40,27 @@ export const supportingProjects: SupportingProjectData[] = [
     note: "Shared, editable demo with fictional data. The API may take about a minute to wake; the video opens independently.",
   },
   {
-    id: "navigate",
+    id: "bruma",
     status: "live",
-    title: navigateProject.title,
-    category: "Frontend website",
+    title: "Bruma Café",
+    category: "Full-stack coffee store",
     summary:
-      "A maritime landing page with English and Spanish content, responsive service sections, legal pages and client-side form validation.",
-    stack: navigateProject.stack,
-    cover: navigateProject.cover,
-    coverAlt: navigateProject.coverAlt,
-    width: 1024,
-    height: 2050,
-    liveUrl: navigateProject.liveUrl,
-    liveLabel: "Visit website",
-    note: "Live bilingual website. Source repository private.",
+      "A trilingual coffee store connected to an admin studio. Follow demo purchases from server-priced checkout to stock updates, sales reporting and order status changes, backed by NestJS and PostgreSQL.",
+    stack: ["React", "TypeScript", "NestJS", "PostgreSQL", "Prisma"],
+    cover: "./images/portfolio/bruma-studio.webp",
+    coverAlt:
+      "Bruma Café's live admin studio, with shared demo sales, order metrics, low-stock counts, a sales trend and leading coffees loaded from its API.",
+    width: 1440,
+    height: 900,
+    liveUrl: "https://coffee-shop-app-nine-lilac.vercel.app/",
+    liveLabel: "Explore demo",
+    repoUrl: "https://github.com/EPraz/coffee-shop-app",
+    walkthroughUrl: "https://coffee-shop-app-nine-lilac.vercel.app/walkthrough",
+    note: "Shared demo data. No real payments or deliveries. The API may need time to wake; the video opens independently.",
   },
+];
+
+export const moreProjects: SupportingProjectData[] = [
   {
     id: "aster",
     status: "live",
@@ -75,25 +81,6 @@ export const supportingProjects: SupportingProjectData[] = [
     note: "Fictional data. Changes stay in your browser; no account or real payments.",
   },
   {
-    id: "bruma",
-    status: "live",
-    title: "Bruma Café",
-    category: "Full-stack coffee store",
-    summary:
-      "A trilingual coffee store connected to an admin studio. Follow demo purchases from server-priced checkout to stock updates, sales reporting and order status changes, backed by NestJS and PostgreSQL.",
-    stack: ["React", "TypeScript", "NestJS", "PostgreSQL", "Prisma"],
-    cover: "./images/portfolio/bruma-studio.webp",
-    coverAlt:
-      "Bruma Café's live admin studio, with shared demo sales, order metrics, low-stock counts, a sales trend and leading coffees loaded from its API.",
-    width: 1440,
-    height: 900,
-    liveUrl: "https://coffee-shop-app-nine-lilac.vercel.app/",
-    liveLabel: "Explore demo",
-    repoUrl: "https://github.com/EPraz/coffee-shop-app",
-    walkthroughUrl: "https://coffee-shop-app-nine-lilac.vercel.app/walkthrough",
-    note: "Shared demo data. No real payments or deliveries. The API may need time to wake; the video opens independently.",
-  },
-  {
     id: "jerskits",
     status: "live",
     title: "Jerskits",
@@ -112,6 +99,22 @@ export const supportingProjects: SupportingProjectData[] = [
     walkthroughUrl: "https://jerskits-marketplace.vercel.app/walkthrough",
     walkthroughLabel: "Watch showcase (0:35)",
     note: "Independent portfolio concept. Checkout is simulated; no real payments or deliveries.",
+  },
+  {
+    id: "navigate",
+    status: "live",
+    title: navigateProject.title,
+    category: "Frontend website",
+    summary:
+      "A maritime landing page with English and Spanish content, responsive service sections, legal pages and client-side form validation.",
+    stack: navigateProject.stack,
+    cover: navigateProject.cover,
+    coverAlt: navigateProject.coverAlt,
+    width: 1024,
+    height: 2050,
+    liveUrl: navigateProject.liveUrl,
+    liveLabel: "Visit website",
+    note: "Live bilingual website. Source repository private.",
   },
   {
     id: "exploradores",

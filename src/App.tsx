@@ -1,5 +1,6 @@
 import { lazy, Suspense } from "react";
 import NavBar from "./components/NavBar";
+import { useInitialSection } from "./hooks/useInitialSection";
 import ContactRail from "./components/ContactRail";
 import { ErrorBoundary } from "./components/errors/ErrorBoundary";
 import ContactUnavailable from "./sections/contact/ContactUnavailable";
@@ -13,6 +14,8 @@ import TechStack from "./sections/techStack/TechStack";
 const Contact = lazy(() => import("./sections/contact/Contact"));
 
 const App = () => {
+  useInitialSection();
+
   return (
     <div className="portfolio-page">
       <a className="skip-link" href="#main-content">
@@ -21,8 +24,8 @@ const App = () => {
       <NavBar />
       <main id="main-content" tabIndex={-1}>
         <Hero />
-        <Showcase />
         <Experience />
+        <Showcase />
         <TechStack />
         <About />
         <section id="contact" tabIndex={-1} aria-label="Contact">

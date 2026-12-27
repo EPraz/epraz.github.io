@@ -7,10 +7,10 @@ through the repository's GitHub Pages workflow.
 The owner approved the compact Projects layout, project captures, concise Skills
 copy and Aster project row.
 
-Projects keeps a compact Keelwatch flagship above horizontal supporting project
-rows. Rows stack on mobile.
-Aster, the project in `GIT/dashboard`, now shows a real light-theme overview
-capture and links to its live demo, public source and walkthrough. This frontend
+Experience comes before Projects. Projects keeps a compact Keelwatch flagship
+above two supporting rows, Project Management and Bruma Café. The other projects
+follow in a text-only "More projects" list. Rows stack on mobile.
+Aster, the project in `GIT/dashboard`, links to its live demo, public source and walkthrough. This frontend
 demo connects leads, sales, inventory and campaign reporting using fictional
 records stored in the visitor's browser; it has no account or real payments.
 
@@ -39,27 +39,26 @@ observations, recorded in the local reconstruction workspace.
 
 ## Page and content
 
-- **Home:** personal introduction, Profile panel with pencil sketch and native section links.
+- **Home:** personal introduction, target role, and a Profile panel with pencil sketch, location, workplace and work status.
 - **Projects:** Keelwatch is the flagship. Its live Fleet capture,
   case study, demo, code, walkthrough, transcript and Maintenance captures expose
   the evidence and its synthetic-data/shared-account context. Its deeper
   explanation and local conflict capture are available in a native disclosure.
   Explore demo is its primary action. Project Management
-  and NAVIGATE join Aster, Bruma Café, Jerskits and Exploradores del Rey as
-  supporting project rows.
+  and Bruma Café are supporting rows with captures. Aster, Jerskits, NAVIGATE and
+  Exploradores del Rey are listed without captures under "More projects".
   Bruma Café connects a trilingual React storefront to a NestJS API, Prisma and
   PostgreSQL. Its real public admin-studio capture shows shared demo sales,
   orders and stock reporting. Server-priced purchases, stock updates and order
   states are persisted by the backend; payments and deliveries remain simulated.
   The refreshed 81-second walkthrough includes the connected store and studio.
   Shared demo data and possible API wake-up delay are explained beside its links.
-  Jerskits shows its real Liverpool hero and links to the trilingual football-shirt
+  Jerskits links to the trilingual football-shirt
   storefront, public source and 35-second product showcase. Size availability,
   catalogue filters and a persistent bag support a simulated guest checkout;
   it has no real payments or deliveries.
   Project Management is live again, with its redesigned Orbit overview, source
-  and independent walkthrough. Exploradores del Rey shows its admin panel with
-  fictional content, public source and a Spanish walkthrough hosted as an MP4
+  and independent walkthrough. Exploradores del Rey links to its public source and a Spanish walkthrough hosted as an MP4
   in this portfolio; its public demo is not available yet. The video is loaded
   only when opened. NAVIGATE opens https://navigate-marine.vercel.app/ and keeps its
   source private. The Projects navigation label and View projects action retain

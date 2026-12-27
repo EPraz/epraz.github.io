@@ -1,4 +1,5 @@
 import FeaturedProject from "./FeaturedProject";
+import MoreProjects from "./MoreProjects";
 import SupportingProject from "./SupportingProject";
 import { supportingProjects } from "../../contants/selectedProjects";
 import "./showcase.css";
@@ -17,6 +18,7 @@ const Showcase = () => (
     <div className="supporting-projects">
       {supportingProjects.map((project) => <SupportingProject key={project.id} project={project} />)}
     </div>
+    <MoreProjects />
   </section>
 );
 

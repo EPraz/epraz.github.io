@@ -4,8 +4,9 @@ import "./profile-panel.css";
 
 const profileFacts = [
   { label: "Based in", value: intro.location },
-  { label: "Focus", value: intro.focus },
-  { label: "Working with", value: intro.tools },
+  { label: "Looking for", value: intro.lookingFor },
+  { label: "Workplace", value: intro.workplace },
+  { label: "Work status", value: intro.workAuthorization },
 ];
 
 const ProfilePanel = () => {

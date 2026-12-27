@@ -1,5 +1,5 @@
 #experience {
-  border-block: var(--site-rule) solid var(--site-border);
+  border-block-end: var(--site-rule) solid var(--site-border);
 }
 
 .career-list {

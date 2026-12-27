@@ -1,5 +1,6 @@
 import { useState } from "react";
 import type { SupportingProjectData } from "../../contants/selectedProjects";
+import ProjectLinks from "./ProjectLinks";
 import "./supporting-project.css";
 
 const SupportingProject = ({ project }: { project: SupportingProjectData }) => {
@@ -22,15 +23,7 @@ const SupportingProject = ({ project }: { project: SupportingProjectData }) => {
         <ul className="project-technologies" aria-label={`${project.title} technologies`}>
           {project.stack.map((tool) => <li key={tool}>{tool}</li>)}
         </ul>
-        <div className="section-actions">
-          {project.status === "live" ? (
-            <a className="site-link" href={project.liveUrl} target="_blank" rel="noreferrer">{project.liveLabel} <span aria-hidden="true">↗</span></a>
-          ) : (
-            <span className="section-kicker">{project.status === "unpublished" ? "Public demo coming soon" : "In development"}</span>
-          )}
-          {project.repoUrl && <a className="site-link" href={project.repoUrl} target="_blank" rel="noreferrer">View code</a>}
-          {project.walkthroughUrl && <a className="site-link" href={project.walkthroughUrl} target="_blank" rel="noreferrer">{project.walkthroughLabel ?? "Watch walkthrough"}</a>}
-        </div>
+        <ProjectLinks project={project} />
         <p className="supporting-project-note">{project.note}</p>
       </div>
     </article>

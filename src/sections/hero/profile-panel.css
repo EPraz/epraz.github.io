@@ -37,7 +37,7 @@
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
   gap: var(--site-space-4);
-  align-items: center;
+  align-items: start;
   padding: var(--site-space-4);
 }
 
@@ -102,6 +102,7 @@
 
   .intro-profile-body {
     gap: var(--site-space-6);
+    align-items: center;
     padding: var(--site-space-5);
   }
 }

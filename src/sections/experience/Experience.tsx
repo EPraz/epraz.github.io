@@ -5,9 +5,8 @@ import "./experience.css";
 const Experience = () => (
   <section id="experience" tabIndex={-1} aria-labelledby="experience-title" className="site-section">
     <header className="section-heading">
-      <p className="section-kicker">Professional experience</p>
-      <h2 id="experience-title">From implementation to production.</h2>
-      <p>Building features, following difficult issues and helping teams deliver reliable software.</p>
+      <p className="section-kicker">Where I have worked</p>
+      <h2 id="experience-title">Experience</h2>
     </header>
     <ol className="career-list">
       {employment.map(({ company, role, period, summary, contributions }) => (

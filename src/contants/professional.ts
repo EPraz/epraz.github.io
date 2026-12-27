@@ -1,20 +1,20 @@
 export const employment = [
   {
     company: "Control Risks",
-    role: "Software Engineer",
+    role: "Software Engineer (Mid-Level)",
     period: "March 2023 — October 2026",
-    summary: "Built enterprise due-diligence and screening workflows with C#/.NET, React, TypeScript and Azure.",
+    summary: "Enterprise screening and due-diligence software, built with C#/.NET, React, TypeScript and Azure.",
     contributions: [
-      { title: "Asynchronous APIs", detail: "Implemented asynchronous screening, reporting and matching workflows with result polling and event notifications; supported testing and production releases." },
-      { title: "Data migration", detail: "Rebuilt endpoints and transformed SQL Server records for a migration from a monolith to microservices and Cosmos DB, preserving business rules and validating application flows." },
-      { title: "Resumable video uploads", detail: "Built a React, C# and Azure Blob Storage workflow for videos up to 800 MB, with parallel chunks, retries and recovery after network interruptions." },
-      { title: "Cross-product integration", detail: "Connected product registration through Azure Service Bus and a React terms-and-conditions flow, coordinating backend integration with another engineering team." },
-      { title: "Quality & production support", detail: "Wrote xUnit and Jest tests, reaching 60% coverage in assigned modules; diagnosed webhook inconsistencies with QA, reviewed code and helped resolve technical blockers." },
+      { title: "React interfaces", detail: "Built React and TypeScript screens from Figma designs, and refactored a large page into smaller components that were easier to change." },
+      { title: "APIs & data migration", detail: "Moved API endpoints from a monolith to Azure Functions and migrated SQL Server data to Cosmos DB, preserving the business rules." },
+      { title: "Service integration", detail: "Helped connect two products through Azure Service Bus, and updated screens, APIs and data mappings for a LexisNexis integration upgrade." },
+      { title: "Production issues", detail: "Fixed wrong screening match counts by tracing the business rules and testing the alert endpoints. No new cases appeared in about a month of follow-up." },
+      { title: "Testing & delivery", detail: "Reached 60% unit-test coverage in assigned modules with xUnit and Jest, reviewed pull requests and followed changes through QA and production." },
     ],
   },
   {
     company: "Live And Invest Overseas",
-    role: "Web Specialist",
+    role: "Web Specialist (Web Development)",
     period: "September 2020 — October 2022",
     summary: "Responsive websites, performance investigation and day-to-day reliability.",
     contributions: [
@@ -30,8 +30,8 @@ export const education = [
 ];
 
 export const languages = [
-  { name: "Spanish", level: "Fluent" },
-  { name: "Portuguese", level: "Fluent" },
+  { name: "Spanish", level: "Native" },
+  { name: "Portuguese", level: "Native" },
   { name: "English", level: "Professional" },
 ];
 

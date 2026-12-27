@@ -4,12 +4,12 @@ export const navLinks = [
     link: "#hero",
   },
   {
-    name: "Projects",
-    link: "#work",
-  },
-  {
     name: "Experience",
     link: "#experience",
+  },
+  {
+    name: "Projects",
+    link: "#work",
   },
   {
     name: "Skills",

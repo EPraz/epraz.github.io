@@ -17,3 +17,8 @@ section[id],
 #main-content {
   scroll-margin-block-start: var(--site-anchor-offset);
 }
+
+/* Keeps direct links to Contact on target while its form loads. */
+.contact-loading {
+  min-block-size: 100svh;
+}
