@@ -45,7 +45,7 @@ observations, recorded in the local reconstruction workspace.
   the evidence and its synthetic-data/shared-account context. Its deeper
   explanation and local conflict capture are available in a native disclosure.
   Explore demo is its primary action. Project Management
-  and Bruma Café are supporting rows with captures. Aster, Jerskits, NAVIGATE and
+  and Bruma Café are supporting rows with captures. Aster, Jerskits and
   Exploradores del Rey are listed without captures under "More projects".
   Bruma Café connects a trilingual React storefront to a NestJS API, Prisma and
   PostgreSQL. Its real public admin-studio capture shows shared demo sales,
@@ -59,9 +59,9 @@ observations, recorded in the local reconstruction workspace.
   it has no real payments or deliveries.
   Project Management is live again, with its redesigned Orbit overview, source
   and independent walkthrough. Exploradores del Rey links to its public source and a Spanish walkthrough hosted as an MP4
-  in this portfolio; its public demo is not available yet. The video is loaded
-  only when opened. NAVIGATE opens https://navigate-marine.vercel.app/ and keeps its
-  source private. The Projects navigation label and View projects action retain
+  in this portfolio. The Exploradores and Keelwatch videos are loaded
+  only when opened; Keelwatch's plays in a dialog on the page. The production page
+  calls the Project Management and Bruma health checks on load so those servers start waking early. The Projects navigation label and View projects action retain
   the existing `#work` anchor.
 - **Experience:** two employment entries, education and languages aligned with
   the supplied CV. The downloadable PDF is an unchanged copy of that source.
@@ -71,7 +71,7 @@ observations, recorded in the local reconstruction workspace.
 - **Contact:** a descriptive email action, LinkedIn and GitHub, plus an EmailJS form with field
   validation, pending feedback, duplicate prevention and recoverable errors.
 
-Typed content lives in `src/contants/keelwatch.ts`, `selectedProjects.ts`, `navigate.ts`, `professional.ts` and
+Typed content lives in `src/contants/keelwatch.ts`, `selectedProjects.ts`, `professional.ts` and
 `contact.ts`. The existing `contants` spelling is intentional. `src/App.tsx`
 composes the sections. Shared CSS tokens live in `src/styles/tokens.css`, with
 section primitives in `src/styles/sections.css` and section-owned styles nearby.

@@ -52,9 +52,10 @@
   color: var(--site-text);
 }
 
-@media (min-width: 48rem) {
+@media (min-width: 64rem) {
   .more-projects-list {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: var(--site-space-7);
   }
 }
 

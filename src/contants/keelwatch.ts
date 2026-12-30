@@ -18,6 +18,9 @@ export const keelwatch = {
   liveUrl: "https://keelwatch-chi.vercel.app/sign-in",
   repoUrl: "https://github.com/EPraz/keelwatch",
   demoUrl: "https://github.com/EPraz/keelwatch#90-second-video",
+  videoSrc: "./walkthrough/keelwatch-walkthrough.mp4",
+  demoNote:
+    "No password needed. If nobody has used the demo recently, it can take up to a minute to start; the video plays right away.",
   transcriptUrl:
     "https://github.com/EPraz/keelwatch/blob/master/docs/flagship/PRODUCT_WALKTHROUGH.md",
   captureUrl:
@@ -29,6 +32,8 @@ export const keelwatch = {
   coverAlt: string;
   conflictCover: string;
   conflictCoverAlt: string;
+  videoSrc: string;
+  demoNote: string;
   transcriptUrl: string;
   captureUrl: string;
   evidence: string;

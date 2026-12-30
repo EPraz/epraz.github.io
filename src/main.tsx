@@ -1,6 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App";
+import { wakeDemoServers } from "./app/wakeDemoServers";
 import { ErrorBoundary } from "./components/errors/ErrorBoundary";
 import { AppErrorFallback } from "./components/errors/ErrorFallbacks";
 import "./index.css";
@@ -20,3 +21,5 @@ createRoot(rootElement).render(
     </ErrorBoundary>
   </StrictMode>,
 );
+
+if (import.meta.env.PROD) wakeDemoServers();

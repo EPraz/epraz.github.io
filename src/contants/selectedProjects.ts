@@ -1,5 +1,3 @@
-import { navigateProject } from "./navigate";
-
 export type SupportingProjectData = {
   id: string;
   title: string;
@@ -101,22 +99,6 @@ export const moreProjects: SupportingProjectData[] = [
     note: "Independent portfolio concept. Checkout is simulated; no real payments or deliveries.",
   },
   {
-    id: "navigate",
-    status: "live",
-    title: navigateProject.title,
-    category: "Frontend website",
-    summary:
-      "A maritime landing page with English and Spanish content, responsive service sections, legal pages and client-side form validation.",
-    stack: navigateProject.stack,
-    cover: navigateProject.cover,
-    coverAlt: navigateProject.coverAlt,
-    width: 1024,
-    height: 2050,
-    liveUrl: navigateProject.liveUrl,
-    liveLabel: "Visit website",
-    note: "Live bilingual website. Source repository private.",
-  },
-  {
     id: "exploradores",
     status: "unpublished",
     title: "Exploradores del Rey",
@@ -132,6 +114,6 @@ export const moreProjects: SupportingProjectData[] = [
     repoUrl: "https://github.com/emr1195/ER-LandigPage/tree/develop",
     walkthroughUrl: "./walkthrough/exploradores-walkthrough.mp4",
     walkthroughLabel: "Watch walkthrough (ES)",
-    note: "Client project. The walkthrough uses fictional content; the public demo is not available yet.",
+    note: "Client project. The walkthrough uses fictional content.",
   },
 ];

@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { keelwatch } from "../../contants/keelwatch";
 import KeelwatchDetails from "./KeelwatchDetails";
+import KeelwatchVideoDialog from "./KeelwatchVideoDialog";
 
 const FeaturedProject = () => {
   const [imageUnavailable, setImageUnavailable] = useState(false);
+  const [isVideoOpen, setIsVideoOpen] = useState(false);
 
   return (
     <article className="featured-work" aria-labelledby="keelwatch-title">
@@ -19,10 +21,13 @@ const FeaturedProject = () => {
           </ul>
           <div className="section-actions">
             <a className="site-button site-button-primary" href={keelwatch.liveUrl} target="_blank" rel="noreferrer">Explore demo <span aria-hidden="true">↗</span></a>
-            <a className="site-link" href={keelwatch.demoUrl} target="_blank" rel="noreferrer">Watch 90-second video</a>
+            <button type="button" className="site-button" onClick={() => setIsVideoOpen(true)}><span aria-hidden="true">▶</span> Watch 90-second video</button>
+          </div>
+          <div className="section-actions">
             <a className="site-link" href={keelwatch.caseStudyUrl} target="_blank" rel="noreferrer">Read case study</a>
             <a className="site-link" href={keelwatch.repoUrl} target="_blank" rel="noreferrer">View code</a>
           </div>
+          <p className="featured-note">{keelwatch.demoNote}</p>
         </div>
         <figure className="featured-capture">
           <div className="featured-image">
@@ -36,6 +41,7 @@ const FeaturedProject = () => {
         </figure>
       </div>
       <KeelwatchDetails />
+      {isVideoOpen && <KeelwatchVideoDialog onClose={() => setIsVideoOpen(false)} />}
     </article>
   );
 };

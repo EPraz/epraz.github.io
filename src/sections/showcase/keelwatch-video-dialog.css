@@ -1,0 +1,57 @@
+.video-dialog {
+  width: min(100vw - var(--site-space-5), 70rem, (100dvh - 13rem) * 1280 / 928);
+  max-width: none;
+  max-height: calc(100dvh - var(--site-space-5));
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: var(--site-rule) solid var(--site-profile-border);
+  border-radius: var(--site-radius);
+  background: var(--site-project-surface);
+  color: var(--site-text);
+}
+
+.video-dialog::backdrop {
+  background: rgb(6 11 16 / 82%);
+}
+
+.video-dialog-content {
+  display: grid;
+  gap: var(--site-space-3);
+  padding: var(--site-space-4);
+}
+
+.video-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--site-space-3);
+}
+
+.video-dialog-header h4 {
+  font-family: var(--site-font-display);
+  font-size: var(--site-type-lead);
+  font-weight: 500;
+  line-height: var(--site-leading-statement);
+}
+
+.video-dialog video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--site-radius);
+}
+
+.video-dialog-note,
+.video-dialog-fallback {
+  color: var(--site-muted);
+  line-height: var(--site-leading-body);
+}
+
+.video-dialog-note {
+  font-size: var(--site-type-small);
+}
+
+.video-dialog-fallback {
+  padding-block: var(--site-space-7);
+}
