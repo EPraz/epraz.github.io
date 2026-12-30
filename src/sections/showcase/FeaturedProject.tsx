@@ -19,6 +19,7 @@ const FeaturedProject = () => {
           </ul>
           <div className="section-actions">
             <a className="site-button site-button-primary" href={keelwatch.liveUrl} target="_blank" rel="noreferrer">Explore demo <span aria-hidden="true">↗</span></a>
+            <a className="site-link" href={keelwatch.demoUrl} target="_blank" rel="noreferrer">Watch 90-second video</a>
             <a className="site-link" href={keelwatch.caseStudyUrl} target="_blank" rel="noreferrer">Read case study</a>
             <a className="site-link" href={keelwatch.repoUrl} target="_blank" rel="noreferrer">View code</a>
           </div>
@@ -31,7 +32,7 @@ const FeaturedProject = () => {
               <img src={keelwatch.cover} alt={keelwatch.coverAlt} width={1440} height={900} loading="lazy" decoding="async" onError={() => setImageUnavailable(true)} />
             )}
           </div>
-          <figcaption>Fleet register · live demo · synthetic data.</figcaption>
+          <figcaption>Fleet overview · live demo · synthetic data.</figcaption>
         </figure>
       </div>
       <KeelwatchDetails />

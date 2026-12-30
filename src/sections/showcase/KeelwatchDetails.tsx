@@ -31,8 +31,7 @@ const KeelwatchDetails = () => {
       <div className="featured-footnote">
         <p>Original personal project with synthetic data. Shared demo accounts identify the role account, not individual visitors.</p>
         <div className="section-actions">
-          <a className="site-link" href={keelwatch.demoUrl} target="_blank" rel="noreferrer">Watch walkthrough (4:48)</a>
-          <a className="site-link" href={keelwatch.transcriptUrl} target="_blank" rel="noreferrer">Transcript &amp; chapters</a>
+          <a className="site-link" href={keelwatch.transcriptUrl} target="_blank" rel="noreferrer">Video transcript &amp; chapters</a>
         </div>
       </div>
     </details>

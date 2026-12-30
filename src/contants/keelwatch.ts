@@ -7,9 +7,9 @@ export const keelwatch = {
   summary:
     "Operations teams need to keep vessel records, certificate risks, crew plans and maintenance changes connected. I built the React workflows, NestJS APIs and PostgreSQL rules, with server-enforced permissions and a shared change history.",
   stack: ["React", "TypeScript", "NestJS", "PostgreSQL", "Prisma"],
-  cover: "./images/portfolio/keelwatch-fleet.webp",
+  cover: "./images/portfolio/keelwatch-overview.webp",
   coverAlt:
-    "Keelwatch's Fleet register, showing synthetic vessels, registry numbers and statuses in the read-only live demo.",
+    "Keelwatch's Overview in the live demo: three synthetic vessels need attention because a certificate is missing, expired or expiring soon.",
   conflictCover: "./images/keelwatch-maintenance-review.png",
   conflictCoverAlt:
     "Keelwatch Maintenance rejects a stale save and compares the previous record, current values and the retained draft.",
@@ -17,7 +17,7 @@ export const keelwatch = {
     "https://github.com/EPraz/keelwatch/blob/master/docs/flagship/CASE_STUDY.md",
   liveUrl: "https://keelwatch-chi.vercel.app/sign-in",
   repoUrl: "https://github.com/EPraz/keelwatch",
-  demoUrl: "https://github.com/EPraz/keelwatch#product-walkthrough-448",
+  demoUrl: "https://github.com/EPraz/keelwatch#90-second-video",
   transcriptUrl:
     "https://github.com/EPraz/keelwatch/blob/master/docs/flagship/PRODUCT_WALKTHROUGH.md",
   captureUrl:

@@ -40,8 +40,8 @@ observations, recorded in the local reconstruction workspace.
 ## Page and content
 
 - **Home:** personal introduction, target role, and a Profile panel with pencil sketch, location, workplace and work status.
-- **Projects:** Keelwatch is the flagship. Its live Fleet capture,
-  case study, demo, code, walkthrough, transcript and Maintenance captures expose
+- **Projects:** Keelwatch is the flagship. Its live Overview capture,
+  case study, demo, code, 90-second video, transcript and Maintenance captures expose
   the evidence and its synthetic-data/shared-account context. Its deeper
   explanation and local conflict capture are available in a native disclosure.
   Explore demo is its primary action. Project Management
