@@ -317,3 +317,11 @@ ER's copied video matches its source hash and passes HTTP 206, MIME, metadata,
 seeking and native playback checks. Section and full-page screenshots were
 inspected at mobile/tablet/desktop sizes. Evidence: `.design/projects-refresh/`.
 Contact was not submitted and no business records were changed.
+
+## Keelwatch media update (2026-12-29)
+
+The flagship now shows the current Keelwatch interface. The cover is the public
+Overview, captured read-only as Demo Auditor at 1440 x 900. The conflict capture was
+retaken from the local app with synthetic data at 1440 x 1100. "Watch 90-second
+video" moves from the disclosure to the main actions and opens the matching section
+of the Keelwatch README; the former 4:48 anchor no longer exists.
