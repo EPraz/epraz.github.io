@@ -2,6 +2,7 @@
 // start. Calling them as soon as the portfolio opens gives them a head start
 // while the visitor reads, so "Explore demo" is more likely to be ready.
 const demoHealthUrls = [
+  "https://keelwatch-api.onrender.com/api/v1/health/live",
   "https://project-management-api-5xe1.onrender.com/health",
   "https://bruma-cafe-api.onrender.com/health",
 ];

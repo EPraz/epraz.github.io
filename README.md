@@ -61,7 +61,7 @@ observations, recorded in the local reconstruction workspace.
   and independent walkthrough. Exploradores del Rey links to its public source and a Spanish walkthrough hosted as an MP4
   in this portfolio. The Exploradores and Keelwatch videos are loaded
   only when opened; Keelwatch's plays in a dialog on the page. The production page
-  calls the Project Management and Bruma health checks on load so those servers start waking early. The Projects navigation label and View projects action retain
+  calls the three demo servers' health checks on load so they start waking early. The Projects navigation label and View projects action retain
   the existing `#work` anchor.
 - **Experience:** two employment entries, education and languages aligned with
   the supplied CV. The downloadable PDF is an unchanged copy of that source.
